@@ -25,7 +25,7 @@
 * Load less than 60 sec
 * Doesn't munch all of your RAM
 * No known crashes
-* >50% Test coverage
+* \>50% Test coverage
 * Enemy attacks readable (visible feedback to player)
 * Player actions readable (visible feedback to player)
 * Versioned releases
