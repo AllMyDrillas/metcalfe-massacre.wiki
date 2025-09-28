@@ -1,3 +1,3 @@
 Welcome to the metcalfe-massacre wiki!
 
-* [Requirements](Home/requirements)
+* [Requirements](Home/Requirements)
