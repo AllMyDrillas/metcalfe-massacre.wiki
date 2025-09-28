@@ -1,4 +1,3 @@
-## Hours
 * No minimum hours, as this is a hobby project
 * No hard deadlines
 * Use discord server for communications
